@@ -3,6 +3,8 @@ import { redirect } from "next/navigation";
 import { MARCA } from "../../lib/marca";
 import { obterSessao } from "../../lib/auth";
 import { sair } from "./actions";
+export const instant = false;
+
 
 function BotaoSair() {
   return (
