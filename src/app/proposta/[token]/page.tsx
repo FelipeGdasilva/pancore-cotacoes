@@ -4,6 +4,8 @@ import type { PlanoCotado, ResultadoCotacao } from "../../../lib/cotacao/tipos";
 import { dataBR, dataHoraBR, hojeSP, reais } from "../../../lib/formatacao";
 import { MARCA } from "../../../lib/marca";
 import { createClient } from "../../../lib/supabase/server";
+export const instant = false;
+
 
 export const metadata: Metadata = {
   title: `Proposta · ${MARCA.nome}`,
