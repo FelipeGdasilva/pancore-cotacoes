@@ -35,9 +35,11 @@ export default async function LayoutApp({ children }: { children: React.ReactNod
 
   const { perfil } = sessao;
   const itens = [
-    { href: "/", rotulo: "Início" },
-    ...(perfil.papel === "admin" ? [{ href: "/configuracao", rotulo: "Configuração" }] : []),
-  ];
+  { href: "/", rotulo: "Início" },
+  { href: "/negociacoes", rotulo: "Funil" },
+  { href: "/negociacoes/nova", rotulo: "Nova negociação" },
+  ...(perfil.papel === "admin" ? [{ href: "/configuracao", rotulo: "Configuração" }] : []),
+];
 
   return (
     <div className="min-h-dvh bg-slate-50">
